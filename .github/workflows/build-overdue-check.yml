@@ -19,6 +19,6 @@ jobs:
     steps:
       - name: Call the overdue-check endpoint
         run: |
-          curl -sS -X POST "https://rios.onrender.com/api/cron/build-overdue-check" \
+          curl -sS -X POST "https://rios-api-bg0r.onrender.com/api/cron/build-overdue-check" \
             -H "X-Cron-Secret: ${{ secrets.CRON_SECRET }}" \
             -w "\nHTTP %{http_code}\n" --fail-with-body
